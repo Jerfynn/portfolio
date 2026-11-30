@@ -460,6 +460,18 @@ a:hover { text-decoration-thickness: 2px; }
           <a href="screenshots/gimbal-sim.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/gimbal-sim.webp" width="1600" height="936" loading="lazy" alt="Browser preview of the DJI Osmo Mobile 6 gimbal model with joint sliders and IMU horizon stabilisation readout"></a>
           <figcaption><strong>Gimbal simulation</strong>Browser preview of the ROS 2 gimbal model with joint sliders and IMU horizon stabilisation.</figcaption>
         </figure>
+        <figure class="visual-card">
+          <a href="screenshots/robosim-electronics.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/robosim-electronics.webp" width="1600" height="936" loading="lazy" alt="RoboSim Studio electronics bench: an ESP32 wired to a LiPo battery, buck converter, five ESCs and I2C sensor modules, with the serial monitor printing depth and heading"></a>
+          <figcaption><strong>RoboSim Studio: electronics bench</strong>An ESP32 AUV wired up and running its FreeRTOS firmware, with live voltages and serial output.</figcaption>
+        </figure>
+        <figure class="visual-card">
+          <a href="screenshots/robosim-harbour.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/robosim-harbour.webp" width="1600" height="936" loading="lazy" alt="RoboSim Studio Harbour scene: a quay with stacked containers, a moored ship and channel buoys"></a>
+          <figcaption><strong>RoboSim Studio: Harbour scene</strong>One of seven scenes for testing land, surface, underwater and aerial vehicles.</figcaption>
+        </figure>
+        <figure class="visual-card">
+          <a href="screenshots/nfyniqcut.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/nfyniqcut.webp" width="1600" height="936" loading="lazy" alt="NfyniQCUT video editor: media bin, GPU program monitor showing a fractal clip with a title, text properties and a multi-track timeline with an audio waveform"></a>
+          <figcaption><strong>NfyniQCUT</strong>Video editor with a multi-track timeline, GPU preview and title tools.</figcaption>
+        </figure>
       </div>
 
       <div class="group">
@@ -522,6 +534,12 @@ a:hover { text-decoration-thickness: 2px; }
         </div>
         <div>
           <article class="proj lead">
+            <h4>RoboSim Studio</h4>
+            <p>Robot simulator for Windows with ten vehicles (rover, quadcopter, AUV, USVs, underwater glider, forklift and more) in seven scenes. Robots see only what their sensors report and are driven by keyboard, Lua controllers, or ESP32 firmware running on a simulated electronics bench with FreeRTOS, real sensor protocols and an electrical rules check.</p>
+            <p class="stack">C++17, raylib, OpenGL, Lua 5.4</p>
+            <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v1.2)</a></div>
+          </article>
+          <article class="proj">
             <h4>XeraCAM</h4>
             <p>Android app for the Skydroid G20 ground controller that streams RTSP video from a PTZ camera over a long-range radio link. Pan, tilt and zoom from an on-screen joystick or a USB or Bluetooth gamepad, with patrol and tracking modes, recording, and per-camera settings.</p>
             <p class="stack">Kotlin, Android, RTSP</p>
@@ -549,8 +567,14 @@ a:hover { text-decoration-thickness: 2px; }
             <div class="links"><a href="https://github.com/Jerfynn/NfyniQChat" target="_blank" rel="noopener">Code on GitHub</a></div>
           </article>
           <article class="proj">
+            <h4>NfyniQCUT</h4>
+            <p>Free video editor for Windows: multi-track timeline with ripple editing, a WebGPU preview, keyframes, 82 effects, animations, transitions, titles and an audio mixer, exported to MP4 through FFmpeg with hardware encoders picked automatically.</p>
+            <p class="stack">Electron, React, TypeScript, WebGPU, FFmpeg</p>
+            <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v0.1)</a></div>
+          </article>
+          <article class="proj">
             <h4>NfyniQ website</h4>
-            <p>Product site for NfyniQ Chat, Smart Reminder Assistant, Sonar Viewer and other tools, with downloads and documentation. Deployed to GitHub Pages automatically on every push.</p>
+            <p>Product site for NfyniQCUT, RoboSim Studio, NfyniQ Chat, Smart Reminder Assistant and other tools, with downloads, older versions and documentation. Deployed to GitHub Pages automatically on every push.</p>
             <p class="stack">React, Vite, GitHub Actions</p>
             <div class="links">
               <a href="https://jerfynn.github.io/NfyniQ/" target="_blank" rel="noopener">Visit the site</a>
