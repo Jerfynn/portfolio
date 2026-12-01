@@ -472,6 +472,18 @@ a:hover { text-decoration-thickness: 2px; }
           <a href="screenshots/nfyniqcut.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/nfyniqcut.webp" width="1600" height="936" loading="lazy" alt="NfyniQCUT video editor: media bin, GPU program monitor showing a fractal clip with a title, text properties and a multi-track timeline with an audio waveform"></a>
           <figcaption><strong>NfyniQCUT</strong>Video editor with a multi-track timeline, GPU preview and title tools.</figcaption>
         </figure>
+        <figure class="visual-card">
+          <a href="screenshots/smartbms.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/smartbms.webp" width="1600" height="936" loading="lazy" alt="NfyniQ SmartBMS on Android with its demo battery: state of charge gauge, pack voltage and current, the 16-cell voltage grid, and voltage and current charts"></a>
+          <figcaption><strong>NfyniQ SmartBMS</strong>Android BMS app with its built-in demo battery: live pack data, cell grid and charts.</figcaption>
+        </figure>
+        <figure class="visual-card">
+          <a href="screenshots/nfyniqcam.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/nfyniqcam.webp" width="1600" height="936" loading="lazy" alt="NfyniQ Cam start screen with link, ONVIF and video status checks, shown with no camera connected"></a>
+          <figcaption><strong>NfyniQ Cam</strong>PTZ camera app for the Skydroid G20, on its start screen with no camera connected.</figcaption>
+        </figure>
+        <figure class="visual-card">
+          <a href="screenshots/sshstudio.webp" target="_blank" rel="noopener"><img class="visual-art" src="screenshots/sshstudio.webp" width="1600" height="936" loading="lazy" alt="SSH Remote Studio sign-in window in its Retro 98 and dark themes"></a>
+          <figcaption><strong>SSH Remote Studio</strong>Remote workspace for Jetson and Raspberry Pi boards, in its Retro 98 and dark themes.</figcaption>
+        </figure>
       </div>
 
       <div class="group">
@@ -497,6 +509,7 @@ a:hover { text-decoration-thickness: 2px; }
             <p>Telemetry station and 3D attitude viewer for underwater gliders. It reads ten channels over a serial port in CSV, JSON or tagged formats, covering roll, pitch, heading, depth, temperature, pressure and battery health.</p>
             <p class="stack">Python, QtPy, PyOpenGL, PyQtGraph</p>
             <p class="note">Built at Xera. The code is private.</p>
+            <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v1.0)</a></div>
           </article>
           <article class="proj">
             <h4>Trinetra TS-100 ground station</h4>
@@ -540,10 +553,10 @@ a:hover { text-decoration-thickness: 2px; }
             <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v1.2)</a></div>
           </article>
           <article class="proj">
-            <h4>XeraCAM</h4>
-            <p>Android app for the Skydroid G20 ground controller that streams RTSP video from a PTZ camera over a long-range radio link. Pan, tilt and zoom from an on-screen joystick or a USB or Bluetooth gamepad, with patrol and tracking modes, recording, and per-camera settings.</p>
-            <p class="stack">Kotlin, Android, RTSP</p>
-            <p class="note">Built at Xera. The code is private.</p>
+            <h4>NfyniQ Cam</h4>
+            <p>Android app for the Skydroid G20 ground controller that streams RTSP video from a PTZ camera over a long-range radio link. Pan, tilt and zoom by swipe, the G20 sticks or a USB or Bluetooth gamepad, with presets, patrol, visual target tracking, recording and per-camera settings. APKs are built by GitHub Actions.</p>
+            <p class="stack">Kotlin, Android, LibVLC, ONVIF</p>
+            <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v1.0)</a></div>
           </article>
           <article class="proj">
             <h4>DJI Osmo Mobile 6 gimbal simulation</h4>
@@ -567,6 +580,18 @@ a:hover { text-decoration-thickness: 2px; }
             <div class="links"><a href="https://github.com/Jerfynn/NfyniQChat" target="_blank" rel="noopener">Code on GitHub</a></div>
           </article>
           <article class="proj">
+            <h4>NfyniQ SmartBMS</h4>
+            <p>Android app for lithium battery BMS boards over Bluetooth LE. It auto-detects JBD, Daly, JK and Webber protocols and shows live pack and cell data, charts, switches and protection limits, with CSV logging and a demo battery. Protocol parsers are unit-tested in GitHub Actions.</p>
+            <p class="stack">Kotlin, Jetpack Compose, Bluetooth LE</p>
+            <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v1.0)</a></div>
+          </article>
+          <article class="proj">
+            <h4>SSH Remote Studio</h4>
+            <p>Desktop workspace for Jetson and Raspberry Pi boards over SSH: SFTP file explorer, code editor, terminal tabs, archive tools, search in files, systemd service and log control, and a live CPU, memory and temperature monitor.</p>
+            <p class="stack">Python, PySide6, Paramiko</p>
+            <div class="links"><a href="https://jerfynn.github.io/NfyniQ/#downloads" target="_blank" rel="noopener">Download (v3.0)</a></div>
+          </article>
+          <article class="proj">
             <h4>NfyniQCUT</h4>
             <p>Free video editor for Windows: multi-track timeline with ripple editing, a WebGPU preview, keyframes, 82 effects, animations, transitions, titles and an audio mixer, exported to MP4 through FFmpeg with hardware encoders picked automatically.</p>
             <p class="stack">Electron, React, TypeScript, WebGPU, FFmpeg</p>
@@ -574,7 +599,7 @@ a:hover { text-decoration-thickness: 2px; }
           </article>
           <article class="proj">
             <h4>NfyniQ website</h4>
-            <p>Product site for NfyniQCUT, RoboSim Studio, NfyniQ Chat, Smart Reminder Assistant and other tools, with downloads, older versions and documentation. Deployed to GitHub Pages automatically on every push.</p>
+            <p>Product site for NfyniQCUT, RoboSim Studio, NfyniQ SmartBMS, NfyniQ Cam, NfyniQ Chat and other tools, with downloads, older versions and documentation. Deployed to GitHub Pages automatically on every push.</p>
             <p class="stack">React, Vite, GitHub Actions</p>
             <div class="links">
               <a href="https://jerfynn.github.io/NfyniQ/" target="_blank" rel="noopener">Visit the site</a>
